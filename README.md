@@ -4,7 +4,6 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/Richkys1/explain-job-to-grandma/rank.svg)](https://make.fun/c/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 [![reward](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/Richkys1/explain-job-to-grandma/reward.svg)](https://make.fun/c/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
-
 One sentence, no jargon, for make.fun's **Explain Your Job to Grandma in One Line** bounty. The job is training AI chatbots; the explanation borrows the most confident creature Grandma already knows.
 
 > Grandma, I train AI chatbots — mostly teaching a very confident parrot to say 'I don't know' before it invents a soup recipe.
